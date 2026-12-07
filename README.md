@@ -1,10 +1,11 @@
 
+
 <h1 align="center">Hi, I'm Shreya Sankpal 👋</h1>
 
 <p align="center">
   <b>Software Engineer | 4+ Years of Experience</b><br/>
   Backend Engineering · Cloud Infrastructure · AI Engineering<br/>
-  MS Computer Science @ SUNY Binghamton (Dec 2026)<br/>
+  M.S. Computer Science | Binghamton University, SUNY<br/>
   Open to Full-Time Software Engineering Opportunities
 </p>
 
@@ -23,7 +24,7 @@
 
 I'm a Software Engineer with **4+ years of experience** developing enterprise applications, backend services, REST APIs, and system integrations.
 
-- 🎓 Pursuing an **M.S. in Computer Science at Binghamton University, SUNY**
+- 🎓 M.S. in Computer Science from Binghamton University, SUNY (December 2026)
 - 💼 Professional software engineering experience in the **United States and India**
 - ⚙️ Experienced in Python, backend development, database optimization, and automated testing
 - ☁️ Building scalable backend services and cloud infrastructure solutions
